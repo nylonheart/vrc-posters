@@ -1,0 +1,24 @@
+{
+  "_comment": "Where each poster sits. rect = [x0, y0, x1, y1] in sheet pixels; omit rect to replace the whole file. groups = names that update several slots at once.",
+  "slots": {
+    "brassveil-nfm": {
+      "world": "BrassveilExpress",
+      "label": "集会ポスター (nfm)  Poster_SheetA 右上",
+      "file": "Poster_SheetA.png",
+      "rect": [1368, 0, 2032, 937]
+    },
+    "utsuro-nfm": {
+      "world": "うつろ横丁",
+      "label": "集会ポスター (nfm)  T_PosterSheetA 右下",
+      "file": "utsuro-yokocho/T_PosterSheetA.png",
+      "rect": [1368, 935, 2032, 1873]
+    },
+    "utsuro-poster1": { "world": "うつろ横丁", "label": "書の掛け紙 1 (番)", "file": "utsuro-yokocho/T_Poster1.png" },
+    "utsuro-poster2": { "world": "うつろ横丁", "label": "書の掛け紙 2 (祭)", "file": "utsuro-yokocho/T_Poster2.png" },
+    "utsuro-poster3": { "world": "うつろ横丁", "label": "書の掛け紙 3 (酒)", "file": "utsuro-yokocho/T_Poster3.png" },
+    "utsuro-poster4": { "world": "うつろ横丁", "label": "書の掛け紙 4 (尋)", "file": "utsuro-yokocho/T_Poster4.png" }
+  },
+  "groups": {
+    "nfm": ["brassveil-nfm", "utsuro-nfm"]
+  }
+}
